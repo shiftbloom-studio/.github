@@ -33,19 +33,6 @@ with anyone who wants to help.
 3. **Craft with warmth** - we review code like gardeners, not judges.
 4. **Grounded in Hamburg** - direct, humble, weatherproof.
 
----
-
-## The toolshed
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1A1216?style=flat)
-![Next.js](https://img.shields.io/badge/Next.js-1A1216?style=flat)
-![React](https://img.shields.io/badge/React-1A1216?style=flat)
-![Tailwind](https://img.shields.io/badge/Tailwind-1A1216?style=flat)
-![Python](https://img.shields.io/badge/Python-1A1216?style=flat)
-![FastAPI](https://img.shields.io/badge/FastAPI-1A1216?style=flat)
-![Three.js](https://img.shields.io/badge/Three.js-1A1216?style=flat)
-![Tauri](https://img.shields.io/badge/Tauri-1A1216?style=flat)
-
 <div align="center">
 
 ```
