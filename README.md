@@ -55,7 +55,7 @@ Two of our tools are live on Cloudflare and free to use.
 | [axiom-llm-training-framework](https://github.com/shiftbloom-studio/axiom-llm-training-framework) | Experimental claim-centric LLM pretraining | `Python` |
 | [circadian-ui](https://github.com/shiftbloom-studio/circadian-ui) | Time-aware theming: tokens that shift with dawn, day, dusk, night | `React` `Tailwind` |
 | [va-dispatcher](https://github.com/shiftbloom-studio/va-dispatcher) | Live dispatch & ACARS tools for virtual airlines | `Hono` `TypeScript` |
-| [open-hallucination-index](https://github.com/shiftbloom-studio/open-hallucination-index) | Calibrated, evidence-backed fact-checking for LLM outputs | `Python` `AI Safety` |
+| [open-hallucination-index](https://github.com/shiftbloom-studio/open-hallucination-index) | Self-hosted fact-checking for LLM output, claim by claim and with sources | `Python` `AI Safety` |
 | [birthday-cake-loading](https://github.com/shiftbloom-studio/birthday-cake-loading) | Capability-adaptive progressive enhancement for React + Next.js | `React` `Next.js` |
 | [what-does-grok-know](https://github.com/shiftbloom-studio/what-does-grok-know) | Your Grok chat export as an explorable 3D brain - no servers, no tracking | `Three.js` |
 
