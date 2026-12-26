@@ -40,13 +40,16 @@ Two of our tools are live on Cloudflare and free to use.
 
 | App | What it does |
 | :--- | :--- |
-| [grow](https://grow.shiftbloom.studio) | An OBS overlay with a to-do list your Twitch chat can edit. Viewers add tasks with `!task` and finish them with `!done`. [Source](https://github.com/shiftbloom-studio/grow) |
-| [convert](https://convert.shiftbloom.studio) | Turns HEIC photos into JPGs and MOV clips into MP4s. Uploads are deleted after 24 hours, and GIF, WebM and audio files are converted inside your browser. |
+| [leaf](https://leaf.shiftbloom.studio) | A pastebin for code and logs with syntax highlighting. Pastes without an account are deleted after 12 hours at the latest. [Source](https://github.com/shiftbloom-studio/leaf) |
+| [elevation](https://elevation.shiftbloom.studio) | An elevation API and map. Latitude and longitude in, metres out, from 25 cm terrain models in Germany to 30 m worldwide. [Source](https://github.com/shiftbloom-studio/elevation) |
 
 ## What we grow
 
 | Project | One line | Tech |
 | :--- | :--- | :--- |
+| [drop](https://github.com/shiftbloom-studio/drop) | File host, pastebin and URL shortener that works with ShareX, on Cloudflare or Node.js | `TypeScript` `Cloudflare` |
+| [convert](https://github.com/shiftbloom-studio/convert) | HEIC to JPG, MOV to MP4 and more, on Cloudflare or in the browser with ffmpeg.wasm | `TypeScript` `Cloudflare` |
+| [grow](https://github.com/shiftbloom-studio/grow) | OBS overlay with a to-do list your Twitch chat can edit with `!task` and `!done` | `TypeScript` `Cloudflare` |
 | [Petal](https://github.com/shiftbloom-studio/petal) | Twitch chat overlay for streamers - set up in a minute, runs on Cloudflare | `SolidStart` `Cloudflare` |
 | [symphony-state](https://github.com/shiftbloom-studio/symphony-state) | Orchestrates multiple state sources without a monolithic global store | `TypeScript` `React` |
 | [openai-privacy-filter-api](https://github.com/shiftbloom-studio/openai-privacy-filter-api) | Inspectable API + sandbox for detecting and redacting privacy spans | `FastAPI` `Next.js` |
