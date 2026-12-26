@@ -9,7 +9,7 @@
 | [leaf](https://leaf.shiftbloom.studio) | Pastebin for code and logs. Pastes without an account are deleted after 12 hours at the latest. | [leaf](https://github.com/shiftbloom-studio/leaf) |
 | [petal](https://petal.shiftbloom.studio) | Twitch chat overlay for OBS with 7TV, BTTV and FFZ emotes, badges and name paints. No login. | [petal](https://github.com/shiftbloom-studio/petal) |
 | [privacy-filter](https://privacy.shiftbloom.studio) | Finds and redacts personal data in text with openai/privacy-filter, in your browser or on a server. | [openai-privacy-filter-api](https://github.com/shiftbloom-studio/openai-privacy-filter-api) |
-| [elevation](https://elevation.shiftbloom.studio) | Elevation API and map. Latitude and longitude in, metres out, from 25 cm terrain models in Germany to 30 m worldwide. | [elevation](https://github.com/shiftbloom-studio/elevation) |
+| [elevation](https://elevation.shiftbloom.studio) | Elevation API and map. Latitude and longitude in, metres out, from a 25 cm terrain model in Baden-Württemberg to 30 m worldwide. | [elevation](https://github.com/shiftbloom-studio/elevation) |
 | [what does grok know?](https://what-does-grok-know.shiftbloom.studio) | Turns your Grok chat export into a 3D map. The export never leaves your browser. | [what-does-grok-know](https://github.com/shiftbloom-studio/what-does-grok-know) |
 | [va-dispatcher](https://va-dispatcher.world) | Live dispatch for virtual airlines, with a Hoppie ACARS station and SimBrief flight plans. | [va-dispatcher](https://github.com/shiftbloom-studio/va-dispatcher) |
 
@@ -46,4 +46,4 @@
 | [npm-package-template](https://github.com/shiftbloom-studio/npm-package-template) | Starting point for an npm package with tsup, Jest, ESLint and Changesets. |
 | [embedding-breaker](https://github.com/shiftbloom-studio/embedding-breaker) | Not started yet. Meant to change media so that embedding models can't read it. |
 
-Questions go to [hi@shiftbloom.studio](mailto:hi@shiftbloom.studio), security and conduct reports to [safety@shiftbloom.studio](mailto:safety@shiftbloom.studio).
+Questions go to [hi@shiftbloom.studio](mailto:hi@shiftbloom.studio), security and conduct reports to [safety@shiftbloom.studio](mailto:safety@shiftbloom.studio). More about the studio is on [shiftbloom.studio](https://shiftbloom.studio), and you can support the work on [Open Collective](https://opencollective.com/shiftbloom-studio).

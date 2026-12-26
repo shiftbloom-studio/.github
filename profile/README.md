@@ -12,7 +12,7 @@ You can use some of them right now, without an account. [leaf](https://leaf.shif
 
 ## Take an issue
 
-Anyone can pick up an issue labelled [help wanted](https://github.com/search?q=org%3Ashiftbloom-studio+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues). Comment with how you would approach it and wait until it is assigned to you, so that two people don't build the same thing. AI tools are fine as long as you have read and understood every line you submit.
+Anyone can pick up an issue labelled [help wanted](https://github.com/search?q=org%3Ashiftbloom-studio+is%3Aissue+is%3Aopen+label%3A%22help+wanted%22&type=issues). Comment with how you would approach it and wait for our go-ahead, so that two people don't build the same thing. AI tools are fine as long as you have read and understood every line you submit.
 
 Write to [hi@shiftbloom.studio](mailto:hi@shiftbloom.studio) about anything else, and to [safety@shiftbloom.studio](mailto:safety@shiftbloom.studio) about security or conduct. More about us is on [shiftbloom.studio](https://shiftbloom.studio), and you can support the work on [Open Collective](https://opencollective.com/shiftbloom-studio).
 
