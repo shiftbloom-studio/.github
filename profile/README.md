@@ -45,9 +45,9 @@ Live on Cloudflare and free to use, no account needed.
 
 | Project | One line | Tech |
 | :--- | :--- | :--- |
-| [drop](https://github.com/shiftbloom-studio/drop) | Self-hosted file host for screenshots, files, text and short links, built for ShareX. Links can expire. Runs on Cloudflare or Node.js | `TypeScript` `Cloudflare` |
-| [convert](https://github.com/shiftbloom-studio/convert) | Self-hosted converter that turns HEIC photos into JPGs and MOV clips into MP4s. Uploads are deleted after 24 hours, and GIF, WebM and audio files are converted inside the browser | `TypeScript` `Cloudflare` |
-| [grow](https://github.com/shiftbloom-studio/grow) | Self-hosted OBS overlay with a to-do list your Twitch chat can edit. Viewers add tasks with `!task` and finish them with `!done` | `TypeScript` `Cloudflare` |
+| [drop](https://github.com/shiftbloom-studio/drop) | File host, pastebin and URL shortener that works with ShareX, on Cloudflare or Node.js | `TypeScript` `Cloudflare` |
+| [convert](https://github.com/shiftbloom-studio/convert) | HEIC to JPG, MOV to MP4 and more, on Cloudflare or in the browser with ffmpeg.wasm | `TypeScript` `Cloudflare` |
+| [grow](https://github.com/shiftbloom-studio/grow) | OBS overlay with a to-do list your Twitch chat can edit with `!task` and `!done` | `TypeScript` `Cloudflare` |
 | [Petal](https://github.com/shiftbloom-studio/petal) | Twitch chat overlay for OBS with 7TV, BTTV and FFZ emotes, no login | `SolidStart` `Cloudflare` |
 | [stem](https://github.com/shiftbloom-studio/stem) | The sign-in behind our apps - a passkey or an emailed code, no passwords, and OIDC with teams | `TypeScript` `Cloudflare` |
 | [rhizome](https://github.com/shiftbloom-studio/rhizome) | Long-term memory your AI agents share over MCP, whichever provider they come from | `TypeScript` `Cloudflare` |
