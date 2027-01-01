@@ -55,7 +55,7 @@ Live on Cloudflare and free to use, no account needed.
 | [symphony-state](https://github.com/shiftbloom-studio/symphony-state) | Updates several React state stores in one transaction, without one big global store | `TypeScript` `React` |
 | [openai-privacy-filter-api](https://github.com/shiftbloom-studio/openai-privacy-filter-api) | Finds and redacts personal data in text, as an API or in your browser | `FastAPI` `Next.js` |
 | [voxcpm2-api](https://github.com/shiftbloom-studio/voxcpm2-api) | REST and WebSocket API for VoxCPM2 speech, with a Tauri desktop client | `Python` `Tauri` |
-| [omnisuite](https://github.com/shiftbloom-studio/omnisuite) | Local voice cloning server built on k2-fsa/OmniVoice - early stage | `Python` |
+| [omnisuite](https://github.com/shiftbloom-studio/omnisuite) | Local voice cloning server built on k2-fsa/OmniVoice | `Python` |
 | [axiom-llm-training-framework](https://github.com/shiftbloom-studio/axiom-llm-training-framework) | Tests whether language models learn more from claims with sources than from flat text | `Python` |
 | [circadian-ui](https://github.com/shiftbloom-studio/circadian-ui) | Time-aware theming: tokens that shift with dawn, day, dusk, night | `React` `Tailwind` |
 | [va-dispatcher](https://github.com/shiftbloom-studio/va-dispatcher) | Live dispatch and ACARS for virtual airlines | `Hono` `TypeScript` |

@@ -56,18 +56,17 @@ Live on Cloudflare and free to use, no account needed.
 | [symphony-state](https://github.com/shiftbloom-studio/symphony-state) | Updates several React state stores in one transaction, without one big global store | `TypeScript` `React` |
 | [openai-privacy-filter-api](https://github.com/shiftbloom-studio/openai-privacy-filter-api) | Finds and redacts personal data in text, as an API or in your browser | `FastAPI` `Next.js` |
 | [voxcpm2-api](https://github.com/shiftbloom-studio/voxcpm2-api) | REST and WebSocket API for VoxCPM2 speech, with a Tauri desktop client | `Python` `Tauri` |
-| [omnisuite](https://github.com/shiftbloom-studio/omnisuite) | Local voice cloning server built on k2-fsa/OmniVoice - early stage | `Python` |
+| [omnisuite](https://github.com/shiftbloom-studio/omnisuite) | Local voice cloning server built on k2-fsa/OmniVoice | `Python` |
 | [axiom-llm-training-framework](https://github.com/shiftbloom-studio/axiom-llm-training-framework) | Tests whether language models learn more from claims with sources than from flat text | `Python` |
 | [circadian-ui](https://github.com/shiftbloom-studio/circadian-ui) | Time-aware theming: tokens that shift with dawn, day, dusk, night | `React` `Tailwind` |
 | [va-dispatcher](https://github.com/shiftbloom-studio/va-dispatcher) | Live dispatch and ACARS for virtual airlines | `Hono` `TypeScript` |
 | [open-hallucination-index](https://github.com/shiftbloom-studio/open-hallucination-index) | Self-hosted fact-checking for LLM output, claim by claim and with sources | `Python` `AI Safety` |
 | [birthday-cake-loading](https://github.com/shiftbloom-studio/birthday-cake-loading) | Loads the heavy parts of a React or Next.js page only on devices that can take them | `React` `Next.js` |
 | [what-does-grok-know](https://github.com/shiftbloom-studio/what-does-grok-know) | Your Grok chat export as an explorable 3D brain - it never leaves your browser | `Three.js` |
-| [webgl-voronoi3d](https://github.com/shiftbloom-studio/webgl-voronoi3d) | Draws large graphs as named 3D Voronoi territories in WebGL - early development | `Three.js` `React` |
+| [webgl-voronoi3d](https://github.com/shiftbloom-studio/webgl-voronoi3d) | Draws large graphs as named 3D Voronoi territories in WebGL | `Three.js` `React` |
 | [omnisuite-registry](https://github.com/shiftbloom-studio/omnisuite-registry) | Public list of receipts for speech made with omnisuite, and a page to check a file against it | `TypeScript` `Cloudflare` |
 | [claude-dusk-theme](https://github.com/shiftbloom-studio/claude-dusk-theme) | Dusk colours from circadian-ui for the Claude desktop app | `TypeScript` |
 | [npm-package-template](https://github.com/shiftbloom-studio/npm-package-template) | Starting point for an npm package with tsup, Jest, ESLint and Changesets | `TypeScript` |
-| [embedding-breaker](https://github.com/shiftbloom-studio/embedding-breaker) | Not started yet - meant to change media so that embedding models can't read it |  |
 
 ---
 
